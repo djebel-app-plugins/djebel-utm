@@ -21,7 +21,7 @@ Hooks the `app.page.full_content` filter (priority 90) and tags every
   djebel-utm.enabled = 0
 
   ; utm_source value to append (default: the current site host)
-  djebel-utm.source = svetlio.com
+  djebel-utm.source = example.com
 
   ; optional extra params (omitted when empty)
   djebel-utm.medium = referral
