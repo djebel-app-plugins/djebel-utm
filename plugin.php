@@ -1,20 +1,20 @@
 <?php
 /*
-plugin_name: Djebel UTM
-plugin_uri: https://djebel.com/plugins/djebel-utm
-description: Automatically appends utm_source (and optional medium/campaign) to outgoing external links for traffic attribution.
-version: 1.0.0
-load_priority: 20
-tags: utm, analytics, links, tracking, attribution
-stable_version: 1.0.0
-min_php_ver: 7.4
-min_dj_app_ver: 1.0.0
-tested_with_dj_app_ver: 1.0.0
-author_name: Svetoslav Marinov (Slavi)
-company_name: Orbisius
-author_uri: https://orbisius.com
-text_domain: djebel-utm
-license: gpl2
+dj_plugin_name: Djebel UTM
+dj_plugin_uri: https://djebel.com/plugins/djebel-utm
+dj_description: Automatically appends utm_source (and optional medium/campaign) to outgoing external links for traffic attribution.
+dj_version: 1.0.0
+dj_load_priority: 20
+dj_tags: utm, analytics, links, tracking, attribution
+dj_stable_version: 1.0.0
+dj_min_php_ver: 7.4
+dj_min_dj_app_ver: 1.0.0
+dj_tested_with_dj_app_ver: 1.0.0
+dj_author_name: Svetoslav Marinov (Slavi)
+dj_company_name: Orbisius
+dj_author_uri: https://orbisius.com
+dj_text_domain: djebel-utm
+dj_license: gpl2
 */
 
 $obj = Djebel_Plugin_Utm::getInstance();
